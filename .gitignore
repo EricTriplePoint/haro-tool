@@ -1,0 +1,17 @@
+# Sensitive credentials - never share these
+credentials.json
+token.json
+
+# Personal client data
+clients.json
+processed_ids.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+venv/
+env/
